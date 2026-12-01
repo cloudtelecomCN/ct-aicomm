@@ -43,7 +43,7 @@ The browser workspace supports pre-purchase requirements, comparison, and report
 2. **Freeze the Requirement Passport.** Record the workload, budget, target regions, latency objectives, data residency, and compliance constraints.
 3. **Prepare candidates and estimates.** Select or register resources with source information. Run sizing and costing, recording assumptions and effective dates. Create combinations by hand or import supported JSON or CSV.
 4. **Run Data Gate.** Select the frozen passport and at least two combinations. Review hard constraints, blockers, and missing evidence, then correct inputs and rerun. Record a value and source for each of the ten analysis metrics or mark it unknown.
-5. **Review multi-objective analysis.** Inspect cost, performance, compliance, and balanced rankings, reasons for exclusions, Pareto results, and sensitivity. Keep estimates distinct from measured values.
+5. **Review the analysis.** Inspect the primary recommendation for each objective, candidate coverage, constraint exclusions, and evidence gaps. The interface does not disclose scoring weights, ranking order, normalization, Pareto membership, or sensitivity results. Keep estimates distinct from measured values.
 6. **Deliver a Basic Report.** Select a run and language. Generate the report with sources, assumptions, limits, and evidence fingerprints. Export JSON, CSV, or a browser-generated PDF. Use the project export and its offline verifier when you need a portable record.
 
 Catalog access, estimates, analysis, and Basic Reports are free self-service features. The sole paid offering is the formal **GPU Decision & Evidence Package** for pre-purchase decisions spanning GPUs, clouds, regions, and networks. An explicit request starts manual quoting and authorization. The written scope may cover a numbered report, decision record, evidence package, and acceptance record.
@@ -53,13 +53,13 @@ Catalog access, estimates, analysis, and Basic Reports are free self-service fea
 ## Local Evaluation Kit 0.2.2
 
 1. Download the ZIP, SHA-256 list, Sigstore bundle, and manual from Resource Center. Verify the download before extraction and prepare Node.js 22 or later.
-2. From the kit directory run `powershell -NoProfile -ExecutionPolicy Bypass -File .\start.ps1` on Windows or `sh start.sh` on Linux. Open the terminal's loopback URL, which defaults to `http://127.0.0.1:43120/`.
-3. Review deployment requirements, candidate exclusions, and the conclusion in the bilingual synthetic example.
-4. Download the sample report as JSON or CSV and the sample evidence as a ZIP. Run `node verify-evidence.mjs <evidence-zip-path>` in the kit directory to match the evidence against the built-in sample offline.
+2. From the kit directory run `.\start.ps1` in Windows PowerShell or `sh start.sh` on Linux. Open the terminal's loopback URL, which defaults to `http://127.0.0.1:43120/`. On headless Linux the service continues running when automatic browser launch is unavailable.
+3. Load the synthetic sample or import data using the bundled schema. Review requirements, combinations, and all ten metrics, then run Data Gate and analysis.
+4. Export project JSON, report JSON or CSV, and the evidence ZIP. Run `node verify-evidence.mjs <evidence-zip-path>` in the kit directory to verify its manifest, file set, and SHA-256 values.
 
-The kit binds to loopback and runs offline without a workspace token or cloud account. Use the Advisor workspace to analyze your own deployment.
+The kit binds to loopback and runs without a cloud account or workspace token. Built-in sample data is labeled `synthetic`. Imported data retains its `imported_unverified` status. The kit is intended for offline evaluation.
 
-[Current download, verification files, and manual](https://cloudtelecom.cn/en/resources/)
+[Release downloads](https://cloudtelecom.cn/en/resources/) · [Kit manual](https://cloudtelecom.cn/downloads/local-evaluation-kit/v0.2.2/README.md)
 
 ## Evidence verification and Q&A
 
