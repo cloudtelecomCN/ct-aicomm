@@ -1,8 +1,16 @@
 # CT-AIComm Product and User Guide
 
-Guide 1.0.0 · November 25, 2026
+Guide 1.1.0 · December 5, 2026
 
 CT-AIComm is a communication and cross-domain coordination operating system for AI. It brings protocol selection, inference communication, infrastructure comparison, cross-domain constraints, and audit evidence into one workflow. Start with the public catalog and synthetic examples, use an authorized workspace for persistent reports, or try the offline evaluation kit.
+
+## CT-AIComm OS V3.3 Preview
+
+The December 5, 2026 product release presents CT-AIComm as one project workflow: requirements, evidence and provenance, option comparison, human review, and decision delivery. The workspace adds Basic and Expert views over the same project facts, plus evidence status and cross-module source references.
+
+The public website is deployed, but V3.3 remains a Preview. The public workspace shows synthetic demonstration data. Tenant workflows require authorized workspace access and have not completed external tenant acceptance. Evidence references are read-only snapshots, and the source system remains authoritative. Connectors shown as schemas, adapters, fixtures, or field mappings do not imply a live customer integration. The product does not automatically procure resources, deploy workloads, switch production traffic, or roll back customer traffic.
+
+This product version is separate from the public repository interface version in `VERSION`. Commercial scoring, ranking, routing, and production execution code are not included in the public repository. Request a controlled demonstration or scoped POC through [CloudTelecom](https://cloudtelecom.cn/en/about/).
 
 ## Choose a starting point
 

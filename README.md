@@ -32,6 +32,24 @@ Every transition may emit versioned decision or action evidence
 
 The diagram is a reference integration model, not a statement that this repository ships a switch driver, Kubernetes controller, OpenTelemetry Collector, OPA policy service, ODAP Gateway, Agent runtime, or production execution plane.
 
+## Current product release
+
+### CT-AIComm OS V3.3 Preview · December 5, 2026
+
+V3.3 is the current website and product release. It brings CT-AIComm together around one project workflow:
+
+`Requirements → evidence and source review → option comparison → human review → decision and evidence delivery`
+
+- **Unified OS overview and workspace:** presents Registry, CT-Bench, CT-Advisor, governance, and integration capabilities as parts of one workflow.
+- **Project-centered work:** guides users through a requirement passport, evidence status, option comparison, human review, and deliverables.
+- **Evidence review:** surfaces source references, data status, exclusions, and open gaps. Aggregated records are read-only snapshots; the source system remains authoritative.
+- **Basic and Expert modes:** change guidance and detail density while preserving the same project facts and access boundaries.
+- **Bilingual experience:** the product overview, workspace, and guide are available in Chinese and English.
+
+V3.3 is a **Preview**, not a general-availability or customer-acceptance claim. The public workspace uses synthetic demonstration data. Authorized tenant workflows require workspace access and have not completed external tenant acceptance. This release does not provide autonomous procurement, workload deployment, production traffic switching, or automatic rollback.
+
+This product release label is separate from this repository's public interface version in `VERSION`. The public source contains contracts, adapters, verification tools, and examples; commercial scoring, ranking, routing, and production execution implementations remain private. See the [CT-AIComm OS overview](https://cloudtelecom.cn/product), [workspace](https://cloudtelecom.cn/products), and [Product and User Guide](docs/product-guide.md). Request a controlled product demonstration or scoped POC through [CloudTelecom](https://cloudtelecom.cn/about).
+
 ## Capabilities
 
 The product guide covers the current website, prerequisites, workflows, and deliverables. [Product and User Guide](docs/product-guide.md) · [中文使用手册](docs/product-guide.zh-CN.md)
