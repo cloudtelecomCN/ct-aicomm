@@ -32,6 +32,24 @@ CT-AIComm
 
 上图是参考集成模型，并不表示本仓库已经提供交换机驱动、Kubernetes Controller、OpenTelemetry Collector、OPA 策略服务、ODAP Gateway、Agent 运行时或生产执行面。
 
+## 当前产品版本
+
+### CT-AIComm OS V3.3 Preview · 2026 年 12 月 5 日
+
+V3.3 是当前官网和产品版本。CT-AIComm 围绕一条项目工作流整合各项能力：
+
+`需求 → 证据与来源复核 → 方案比较 → 人工复核 → 决策与证据交付`
+
+- **统一 OS 总览与工作台：** 将 Registry、CT-Bench、CT-Advisor、治理和集成能力放入同一工作流说明。
+- **项目主线：** 引导用户完成需求护照、证据状态查看、方案比较、人工复核和交付。
+- **证据复核：** 展示来源引用、数据状态、排除项和待补缺口。聚合信息为只读快照，权威记录仍由来源系统维护。
+- **基础/专家模式：** 调整操作引导与信息密度，项目事实和权限边界保持一致。
+- **中英文产品体验：** 产品总览、工作台和使用手册提供中英文版本。
+
+V3.3 当前为 **Preview**，不代表正式 GA 或客户验收完成。公开工作台使用合成演示数据；租户工作流需要经授权的工作区访问，尚未完成外部租户验收。本版本不提供自动采购、工作负载部署、生产流量切换或自动回滚。
+
+产品版本与本仓库 `VERSION` 中的公开接口版本相互独立。公开仓库发布接口合同、适配器、验证工具和样例；商业评分、排序、路由和生产执行实现保留在私有侧。参阅[CT-AIComm OS 总览](https://cloudtelecom.cn/product)、[工作台](https://cloudtelecom.cn/products)和[产品功能与使用手册](docs/product-guide.zh-CN.md)。企业演示或具名 POC 请通过 [CloudTelecom](https://cloudtelecom.cn/about) 联系。
+
 ## 能力清单
 
 产品手册覆盖现有网站功能、使用条件、操作流程和输出。 [中文使用手册](docs/product-guide.zh-CN.md) · [English Product and User Guide](docs/product-guide.md)
